@@ -1,0 +1,17 @@
+---
+description: Core repository rules, multi-tool single source of truth, and .agents/ routing
+alwaysApply: true
+---
+
+# Core Project Guidelines (Cursor Bridge)
+
+Follow [`AGENTS.md`](../../AGENTS.md) as the single source of truth for this repository.
+
+## Mandatory References
+- Architecture & Service Boundaries: [`.agents/rules/01-architecture.md`](../../.agents/rules/01-architecture.md)
+- Coding Standards, pnpm, Husky & Prettier: [`.agents/rules/02-coding-standards.md`](../../.agents/rules/02-coding-standards.md)
+- Security (RS256 JWT, Cookies, Gateway): [`.agents/rules/06-security-guidelines.md`](../../.agents/rules/06-security-guidelines.md)
+- Testing Strategy (Vitest, RTL, Supertest): [`.agents/rules/07-testing-guidelines.md`](../../.agents/rules/07-testing-guidelines.md)
+
+## Workflow Skills
+Load the matching skill in [`.agents/skills/`](../../.agents/skills/) before implementing features, bug fixes, migrations, or reviews.

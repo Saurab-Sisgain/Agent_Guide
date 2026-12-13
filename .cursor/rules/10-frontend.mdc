@@ -1,0 +1,16 @@
+---
+description: Frontend rules for React, TypeScript, Vite, TanStack Router/Query, shadcn/ui, and Zod
+globs:
+  - "frontend/**"
+alwaysApply: false
+---
+
+# Frontend Guidelines (Cursor Bridge)
+
+When editing files under `frontend/`, follow:
+- [`.agents/rules/03-frontend-guidelines.md`](../../.agents/rules/03-frontend-guidelines.md)
+- [`.agents/skills/react-development/SKILL.md`](../../.agents/skills/react-development/SKILL.md)
+- [`.agents/skills/openapi-contracts/SKILL.md`](../../.agents/skills/openapi-contracts/SKILL.md)
+- [`.agents/skills/testing-strategy/SKILL.md`](../../.agents/skills/testing-strategy/SKILL.md)
+
+Key constraints: feature-based `src/features/<domain>/`, file-based `src/routes/` (TanStack Router), `openapi-fetch` with `credentials: 'include'`, TanStack Query for server state, Zustand/Context for UI state only, React Hook Form + Zod, Tailwind + shadcn/ui with dark-mode CSS variables.

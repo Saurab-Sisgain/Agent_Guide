@@ -1,0 +1,22 @@
+---
+description: Backend rules for Express microservices, Turborepo, Prisma, PostgreSQL, RabbitMQ, and Docker
+globs:
+  - "backend/**"
+  - "docker-compose*.yml"
+  - "**/Dockerfile*"
+alwaysApply: false
+---
+
+# Backend & Infrastructure Guidelines (Cursor Bridge)
+
+When editing files under `backend/` or Docker configs, follow:
+- [`.agents/rules/04-api-guidelines.md`](../../.agents/rules/04-api-guidelines.md)
+- [`.agents/rules/05-database-guidelines.md`](../../.agents/rules/05-database-guidelines.md)
+- [`.agents/rules/06-security-guidelines.md`](../../.agents/rules/06-security-guidelines.md)
+- [`.agents/skills/express-microservice/SKILL.md`](../../.agents/skills/express-microservice/SKILL.md)
+- [`.agents/skills/api-gateway-auth/SKILL.md`](../../.agents/skills/api-gateway-auth/SKILL.md)
+- [`.agents/skills/prisma-database/SKILL.md`](../../.agents/skills/prisma-database/SKILL.md)
+- [`.agents/skills/event-driven-messaging/SKILL.md`](../../.agents/skills/event-driven-messaging/SKILL.md)
+- [`.agents/skills/docker-monorepo/SKILL.md`](../../.agents/skills/docker-monorepo/SKILL.md)
+
+Key constraints: `pnpm` workspaces + Turborepo + `tsup`, schema/database-per-service Prisma isolation, API Gateway single entry point, `RS256` JWT in HTTP-only cookies, Zod + centralized error middleware, `pino` with `x-correlation-id`, RabbitMQ async events with DLQs.
